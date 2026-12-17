@@ -1,0 +1,4 @@
+interface:
+  display_name: "现俄研 · 历史现实主义"
+  short_description: "在现代俄罗斯研究中分析人的选择、信仰与责任，审看整篇叙事的实际立场"
+  default_prompt: "请用 $modern-russia-realism 审读这份历史文案，指出哪些判断经得起史料检验，哪些分歧值得展开，保留我的改字。"

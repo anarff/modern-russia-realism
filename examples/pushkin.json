@@ -1,0 +1,98 @@
+{
+  "documents": [
+    {
+      "id": "notes",
+      "role": "编者笔记，供检索演示",
+      "path": "notes.json",
+      "format": "records"
+    }
+  ],
+  "sources": [
+    {
+      "id": "decree",
+      "origin": "ru-506",
+      "title": "Указ Президента РФ от 21.05.1997 № 506 · 第1条（法规转载，修订版）",
+      "locator": "https://legalacts.ru/doc/ukaz-prezidenta-rf-ot-21051997-n-506/"
+    },
+    {
+      "id": "press",
+      "origin": "kommersant-19970607",
+      "title": "Коммерсантъ · 1997-06-07 第1版 · 记者节录文化委员会会议对话",
+      "locator": "https://www.kommersant.ru/doc/179062"
+    },
+    {
+      "id": "transport",
+      "origin": "mintrans-names",
+      "title": "俄罗斯交通部 · 三座莫斯科机场人名命名",
+      "locator": "https://www.mintrans.gov.ru/press-center/branch-news/1443"
+    },
+    {
+      "id": "museum",
+      "origin": "tolstoy-events",
+      "title": "托尔斯泰博物馆 · Пушкинская карта · Молодой Толстой 项目页",
+      "locator": "https://tolstoymuseum.ru/pushkinskaya-karta/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "calendar",
+      "status": "reported",
+      "statement": "1997年5月21日第506号总统令第1条设立俄罗斯普希金日，每年在诗人生日纪念。",
+      "links": [
+        {
+          "source": "decree",
+          "stance": "supports",
+          "note": "第1条规定纪念，不能据此认定新增休息日。核当年具体实施还应比对初版和当年的工作日历。"
+        }
+      ]
+    },
+    {
+      "id": "exchange",
+      "status": "reported",
+      "statement": "据6月7日见报的节录，叶利钦谈6月6日放假，丘拜斯玩笑般问能否替代11月7日，叶利钦没有赞成。",
+      "links": [
+        {
+          "source": "press",
+          "stance": "supports",
+          "note": "记者标作 шутливо；保留语气的来源。节录并非逐字速记。"
+        }
+      ]
+    },
+    {
+      "id": "replace",
+      "status": "open",
+      "statement": "能否把普希金日的设立解释为官方决定用诗人替代十月革命纪念？",
+      "gap": "要找起草、讨论、劳动法及实际休假安排，辨别公开试探、正式提案和落实。",
+      "links": [
+        {
+          "source": "decree",
+          "stance": "context",
+          "note": "法令早于这场谈话，第1条没有替代规定。"
+        },
+        {
+          "source": "press",
+          "stance": "challenges",
+          "note": "报道中的答复不支持已决定替代，也不足以排除其他场合有人推动。"
+        }
+      ]
+    },
+    {
+      "id": "symbol",
+      "status": "inference",
+      "statement": "普希金的名字在莫斯科能跨出文学展览，进入出行和公共文化消费。",
+      "gap": "不能据这些个案估计全城频率、受众信念或推测统一命名动机。",
+      "links": [
+        {
+          "source": "museum",
+          "stance": "supports",
+          "note": "博物馆列出可用卡项目，不提供购票人认同调查。"
+        },
+        {
+          "source": "transport",
+          "stance": "supports",
+          "note": "谢列梅捷沃冠名普希金。同批另有罗蒙诺索夫、图波列夫，构成比较对象。"
+        }
+      ]
+    }
+  ]
+}
