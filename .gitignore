@@ -1,0 +1,19 @@
+# Publication repository. Only reviewed distributable files are tracked.
+*
+!*/
+!.gitignore
+!.gitattributes
+!README.md
+!SKILL.md
+!agents/openai.yaml
+!scripts/*.py
+!tests/*.py
+!references/*.md
+!examples/*.json
+!evals/*.json
+!tools/*.py
+!docs/*.md
+**/__pycache__/
+**/.env*
+**/private/
+**/local/
